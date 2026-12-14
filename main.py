@@ -9,8 +9,8 @@ phrase, and wording a person would actually say out loud.
 import os
 
 LINE = (
-    "Sorry I'm late, my chips got stuck in the vending machine "
-    "and I could not leave a man behind."
+    "Sorry, my chips got stuck in the vending machine"
+    ", and I never leave a man behind."
 )
 
 
